@@ -1,0 +1,6 @@
+{
+  "name": "Amritsari Haveli",
+  "description": "Premium traditional restaurant website for Amritsari Haveli in Raebareli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
